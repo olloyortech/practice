@@ -1,7 +1,7 @@
 ''' CLASS
 (1) What is class
 (2) ordinary vs static properties
-(3) special methods
+(3) special methods/magic methods
 '''
 
 print("===== What is class =====")
