@@ -1,3 +1,31 @@
+/*TASK K: 
+
+Shunday function yozing, u string qabul qilsin va string ichidagi unli harflar sonini qaytarsin.
+MASALAN: countVowels("string") return 1;
+*/
+//Yechim:
+
+function countVowels(str) {
+    let count = 0;
+
+    for (let i = 0; i < str.length; i++) {
+        if ("aeiou".includes(str[i].toLowerCase())) {
+            count++;
+        }
+    }
+
+    return count;
+}
+
+console.log(countVowels("Merry")); // 1
+console.log(countVowels("david"));  // 2
+console.log(countVowels("olloyor")); // 5
+
+
+
+
+
+
 /* TASK F:
 
 Yagona string argumentga ega findDoublers nomli function tuzing
